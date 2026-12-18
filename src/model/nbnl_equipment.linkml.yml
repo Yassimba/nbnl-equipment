@@ -540,9 +540,8 @@ classes:
         required: false
         multivalued: false
       BaseVoltage:
-        description: Base voltage of the transformer end. This is essential for PU
-          computation. Each end of a transformer has a base voltage of its own, so a
-          transformer, which is in no voltage level, gives its voltages here.
+        description: Base voltage of the transformer end.  This is essential for PU
+          calculation.
         slot_uri: cim:TransformerEnd.BaseVoltage
         range: BaseVoltage
         required: false
